@@ -25,7 +25,7 @@
 
 **Thursday (alternating):**
 * Judge A Beer By Its Label (audio embedded into Medium post)
-* Ask A Brewer (Facebook Note; Medium post is released two weeks later)
+* Ask A Brewer (Facebook Note; Medium post is released one week later)
 
 **Friday:**
 * Episode 3, "big show," typically includes 1-3 beer reviews
