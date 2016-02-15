@@ -7,6 +7,7 @@
 * Slack tips and tricks
 * JIRA tickets & sprints
 
+***
 
 ## Social Media Posting
 
@@ -35,3 +36,10 @@
 
 **Sunday:**
 * Throwback blog post on Medium
+
+***
+
+## Medium posts:
+
+* [Blog post template](https://medium.com/@ashleyweigel/fc4765413ee0)
+* [Footer template: Medium](https://medium.com/@natalievenuto/8bbcf0e669d5)
