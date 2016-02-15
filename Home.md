@@ -11,6 +11,9 @@
 
 ## Social Media Posting
 
+### Social Media Scheduling:
+We use Buffer to schedule social media posts. Login credentials for Buffer and all social accounts can be found [here](https://docs.google.com/spreadsheets/d/1-KifMaU8vO9NyEXZcaGg5dHbrfirWRHoop9DBuVx0xk/edit?usp=sharing).
+
 ### Content schedule:
 
 **Monday:**
@@ -40,6 +43,8 @@
 ***
 
 ## Medium posts:
+
+We use Medium to post show recaps every Monday, Wednesday and Friday. We also post a throwback post each Saturday and Sunday. Judge a Beer by Its Label, Ask a Brewer and This Week in Michigan Beer are also posted on Medium, but our primary goal is to post them on Facebook Notes because we get MUCH better engagement (think 2,700+ views on Facebook Notes vs 18 on Medium for our first Ask A Brewer segment) using Facebook's native blogging platform.
 
 * [Blog post template](https://medium.com/@ashleyweigel/fc4765413ee0)
 * [Footer template: Medium](https://medium.com/@natalievenuto/8bbcf0e669d5)
