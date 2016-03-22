@@ -10,6 +10,8 @@ We use MailChimp to manage our subscriber list, create content for the monthly n
 ### Template: Design & Content
 See [newsletters](http://goo.gl/RiXX2b) for design and content examples. The format should be as following:
 
+![MIBS-Newsletter-Header](https://goo.gl/Knh8Y4)
+
 *Header Image/MIBS logo (links to our website)*
 
 *Content 1:* Monday show from the current week or most interesting recent show.
