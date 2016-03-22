@@ -13,8 +13,3 @@
 * GIF for **Medium** (see [recommended image sizes](https://help.medium.com/hc/en-us/articles/216754477-Preferred-Image-Sizes))
 * GIF for **Twitter** and *8Facebook post** (1600 width x 1000 max height; can be shorter)
 * MP4 video for **Instagram post** (1024 x 1024)
-
-## Friday/Saturday: Record shows for Monday-Wednesday-Friday
-* Monday: review
-* Wednesday: review or interview
-* Friday: big show; 2+ reviews
