@@ -7,7 +7,7 @@
 ***
 
 ### Online accounts:
-* [Online Account Login Credentials](https://goo.gl/WVMa4E)
+* [Login Credentials](https://goo.gl/WVMa4E)
 * Blog: [blog.michiganbeershow.com](https://blog.michiganbeershow.com/) (Publishing: Medium)
 * [Facebook Page](https://www.facebook.com/MichiganBeerShow)
 * [Twitter](https://twitter.com/mibeershow)
