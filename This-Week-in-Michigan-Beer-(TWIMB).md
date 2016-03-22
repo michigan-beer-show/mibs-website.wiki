@@ -1,6 +1,6 @@
 # Weekly tasks & deadlines:
 
-### ## Wednesday: Source This Week in Michigan Beer (TWIMB) Events
+### Wednesday: Source This Week in Michigan Beer (TWIMB) Events
 * Use **[Events Tool](http://mibs-staging.herokuapp.com/tools/events_tool)**
 * Source five (5) events for the upcoming week; start with Monday (week is Monday–Sunday)
 * Try to include events from all major regions of the state: West MI, Central MI, East side, Northern MI
