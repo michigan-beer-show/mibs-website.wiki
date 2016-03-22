@@ -6,7 +6,7 @@
 * Try to include events from all major regions of the state: West MI, Central MI, East side, Northern MI
 * List events chronologically
 * Source images from **Facebook event page;** add to **Medium Post** ([template](https://medium.com/@natalievenuto/107836c96f)) and **Facebook Note** ([template](https://www.facebook.com/notes/the-michigan-beer-show/template-this-week-in-mi-beer/765825013555094))
-* Send images to natalie@michiganbeershow.com or via [Slack](https://michiganbeershow.slack.com/messages/@natalie/).
+* Send images to Natalie via [email](natalie@michiganbeershow.com) or [Slack](https://michiganbeershow.slack.com/messages/@natalie/).
 
 ### TWIMB Social promotion:
 * Static image for the **Facebook Note** (cover photo: 1200 pixels (width) by 445 pixels (height))
