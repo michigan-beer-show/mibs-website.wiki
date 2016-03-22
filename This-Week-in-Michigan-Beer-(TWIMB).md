@@ -10,8 +10,8 @@
 
 ### Social Promotion Prep & Scheduling
 **Images:**
-* Static image for the **Facebook Note** (cover photo: 1200px w x 445px h)
-* GIF for **Medium** (see [recommended image sizes](https://help.medium.com/hc/en-us/articles/216754477-Preferred-Image-Sizes))
-* GIF for **Twitter** and *8Facebook post** (1600 width x 1000 max height; can be shorter)
-* MP4 video for **Instagram post** (1024 x 1024)
-* Send Medium post link & social images (Twitter and Facebook GIF, Instagram MP4) to [Caitlin](https://michiganbeershow.slack.com/messages/@caitlin/).
+1. Static image for the **Facebook Note** (cover photo: 1200px w x 445px h)
+1. GIF for **Medium** (see [recommended image sizes](https://help.medium.com/hc/en-us/articles/216754477-Preferred-Image-Sizes))
+1. GIF for **Twitter** and *8Facebook post** (1600 width x 1000 max height; can be shorter)
+1. MP4 video for **Instagram post** (1024 x 1024)
+1. Send Medium post link & social images (Twitter and Facebook GIF, Instagram MP4) to [Caitlin](https://michiganbeershow.slack.com/messages/@caitlin/).
