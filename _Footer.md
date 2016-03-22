@@ -1,1 +1,1 @@
-[Blog](https://blog.michiganbeershow.com/) · [Facebook Page](https://www.facebook.com/MichiganBeerShow) · [Twitter](https://twitter.com/mibeershow) · [Instagram](https://www.instagram.com/mibeershow/)· [Untappd](https://untappd.com/user/mibeershow)
+[Blog](https://blog.michiganbeershow.com/) · [Facebook](https://www.facebook.com/MichiganBeerShow) · [Twitter](https://twitter.com/mibeershow) · [Instagram](https://www.instagram.com/mibeershow/) · [Untappd](https://untappd.com/user/mibeershow)
