@@ -10,7 +10,7 @@ We use MailChimp to manage our subscriber list, create content for the monthly n
 ### Template: Design & Content
 See [newsletters](http://goo.gl/RiXX2b) for design and content examples. The format should be as following:
 
-Header Image/MIBS logo (links to our website)
+*Header Image/MIBS logo (links to our website)*
 
 *Content 1:* Monday show from the current week or most interesting recent show.
 Image 1 and formatting: use a large (600px width) image that links to the blog post. Use image cards in MailChimp template designer to insert image and caption. Make sure that the formatting is #32beeb for links/titles and #000 for all other body text.
